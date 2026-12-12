@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../template/base.css">
+<style>
+  .phone-wrap { position: absolute; left: 50%; transform: translateX(-50%); top: 640px; }
+  .phone { width: 470px; height: 820px; }
+  .screen { padding: 26px 26px 0; }
+  .nav { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+  .nav .lg { width: 38px; height: 38px; border-radius: 10px; background: var(--grad); }
+  .nav .burger { margin-left: auto; width: 34px; display: flex; flex-direction: column; gap: 6px; }
+  .nav .burger i { height: 4px; border-radius: 2px; background: #e9e9ef; }
+  .hero { padding: 30px 28px 32px; }
+  .hero .ttl { font: 700 34px/1.15 'Poppins'; color: #fff; }
+  .call { margin-top: 24px; display: inline-flex; align-items: center; gap: 10px; height: 64px; padding: 0 30px; border-radius: 32px; background: #fff; color: #0b0b11; font: 700 26px/1 'Poppins'; }
+  .call svg { width: 24px; height: 24px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
+  .grid2 .tile { height: 120px; padding: 20px; }
+  .grid2 .tile .sk { width: 70%; height: 14px; margin-bottom: 12px; }
+  .grid2 .tile .sk + .sk { width: 50%; background: #2c2c35; }
+</style>
+</head><body>
+<div class="slide">
+  <div class="top"><img class="logo" src="../../template/logo.svg"><span class="handle">@zrob_mi_strone</span><span class="tag">Test</span></div>
+  <div class="content">
+    <div class="h1">Sprawdź stronę<br><span class="grad">w telefonie.</span></div>
+    <div class="lead">Klient z okolicy szuka Cię najczęściej w komórce. Ten test zajmie Ci 30 sekund.</div>
+  </div>
+  <div class="phone-wrap">
+    <div class="phone">
+      <div class="notch"></div>
+      <div class="screen">
+        <div class="nav"><span class="lg"></span><span class="sk" style="width:150px;background:#4a4a55"></span><span class="burger"><i></i><i></i><i></i></span></div>
+        <div class="hero">
+          <div class="ttl">Twoja Firma<br>w Twojej okolicy</div>
+          <div class="call"><svg viewBox="0 0 24 24" fill="none" stroke="#0b0b11" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Zadzwoń</div>
+        </div>
+        <div class="grid2">
+          <div class="tile"><div class="sk"></div><div class="sk"></div></div>
+          <div class="tile"><div class="sk"></div><div class="sk"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

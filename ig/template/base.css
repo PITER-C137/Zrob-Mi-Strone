@@ -1,0 +1,136 @@
+/* Zrób mi stronę – Instagram 1080x1350 (4:5). Wspólny styl wszystkich grafik. */
+@import url(./fonts.css);
+
+:root {
+  --bg: #07070e;
+  --white: #ffffff;
+  --handle: #d7d8e4;
+  --body: #a0a2b8;
+  --muted: #6c6e85;
+  --label: #b9a6ff;
+  --tag-fill: #201f49;
+  --tag-border: #603fa8;
+  --tag-text: #d9c8ff;
+  --card: #13131a;
+  --card-border: #2a2a32;
+  --blue: #4e8bff;
+  --violet: #8a60ff;
+  --purple: #b767ff;
+  --grad: linear-gradient(90deg, #4e8bff 0%, #b767ff 100%);
+  --grad-btn: linear-gradient(90deg, #508aff 0%, #8a60ff 50%, #c26aff 100%);
+  --green: #4ade80;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--bg); }
+body { font-family: 'Poppins', sans-serif; color: var(--white); -webkit-font-smoothing: antialiased; }
+
+/* ---------- tło: baza + niebieska poświata (prawy górny) + fioletowa (lewy dolny) + siatka 60px ---------- */
+.slide {
+  position: relative; width: 1080px; height: 1350px; overflow: hidden;
+  background:
+    radial-gradient(circle 640px at 100% 0%, #121d3d 0%, rgba(18,29,61,0) 100%),
+    radial-gradient(circle 780px at 0% 100%, #36196a 0%, rgba(54,25,106,0) 100%),
+    var(--bg);
+}
+.slide::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.022) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.slide > * { position: relative; }
+
+/* ---------- nagłówek: logo + @handle + pigułka z etykietą ---------- */
+.top { position: absolute; left: 72px; right: 73px; top: 58px; height: 64px; display: flex; align-items: center; }
+.logo { width: 64px; height: 64px; display: block; }
+.handle { margin-left: 17px; font: 400 28px/1 'Poppins'; color: var(--handle); letter-spacing: .3px; }
+.tag {
+  margin-left: auto; height: 57px; padding: 0 25px; border-radius: 29px;
+  display: flex; align-items: center;
+  background: var(--tag-fill); border: 1.5px solid var(--tag-border);
+  font: 600 24px/1 'Poppins'; letter-spacing: 2.4px; text-transform: uppercase; color: var(--tag-text);
+}
+
+/* ---------- treść ---------- */
+.content { position: absolute; left: 90px; right: 90px; top: 188px; bottom: 90px; display: flex; flex-direction: column; }
+.h1 { font: 700 90px/94px 'Poppins'; letter-spacing: -3px; color: var(--white); }
+.h1.xl { font-size: 104px; line-height: 108px; }
+.grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lead { margin-top: 34px; font: 400 36px/52px 'Poppins'; color: var(--body); }
+.lead b, .body b { color: var(--white); font-weight: 700; }
+.body { font: 400 36px/52px 'Poppins'; color: var(--body); }
+.label { font: 600 30px/1 'Poppins'; letter-spacing: 5px; text-transform: uppercase; color: var(--label); }
+.title { font: 700 88px/96px 'Poppins'; letter-spacing: -2.5px; color: var(--white); }
+.spacer { flex: 1; }
+
+/* lista w kartach z ptaszkiem */
+.cards { display: flex; flex-direction: column; gap: 23px; }
+.card {
+  display: flex; align-items: center; gap: 22px; min-height: 114px; padding: 22px 30px;
+  background: var(--card); border: 1.5px solid var(--card-border); border-radius: 22px;
+  font: 500 34px/1.3 'Poppins'; color: var(--white);
+}
+.card .t { font: 700 36px/1.2 'Poppins'; }
+.card .d { font: 400 28px/1.35 'Poppins'; color: var(--body); margin-top: 6px; }
+
+/* ikonka ptaszka w gradientowym kółku */
+.check { flex: none; width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, #4e8bff, #b767ff); display: grid; place-items: center; }
+.check svg { width: 22px; height: 22px; }
+.check.sm { width: 34px; height: 34px; }
+.check.sm svg { width: 18px; height: 18px; }
+
+/* pigułka z ptaszkiem */
+.pills { display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
+.pill {
+  display: inline-flex; align-items: center; gap: 16px; height: 66px; padding: 0 28px 0 20px; border-radius: 33px;
+  background: var(--card); border: 1.5px solid var(--card-border);
+  font: 500 31px/1 'Poppins'; color: var(--white);
+}
+.pill.lg { height: 82px; border-radius: 41px; padding: 0 34px 0 22px; font-size: 34px; }
+
+/* przycisk CTA + adres strony */
+.cta-row { display: flex; align-items: center; gap: 36px; }
+.btn {
+  height: 108px; padding: 0 56px; border-radius: 54px; display: inline-flex; align-items: center;
+  background: var(--grad-btn); box-shadow: 0 0 70px rgba(138,96,255,.45);
+  font: 700 40px/1 'Poppins'; color: #fff;
+}
+.site { font: 700 36px/1 'Poppins'; color: #fff; letter-spacing: -.3px; }
+
+/* makieta przeglądarki */
+.browser {
+  border: 6px solid #e9e9ef; border-radius: 34px; background: #0b0b11; overflow: hidden;
+  box-shadow: 0 0 140px rgba(120,80,255,.14);
+}
+.browser .bar { height: 84px; display: flex; align-items: center; gap: 14px; padding: 0 28px; border-bottom: 5px solid #e9e9ef; }
+.browser .dot { width: 18px; height: 18px; border-radius: 50%; background: #fff; }
+.browser .url {
+  margin-left: 30px; flex: 1; height: 42px; border-radius: 21px; background: #1c1c23; display: flex; align-items: center; gap: 10px; padding: 0 20px;
+  font: 400 24px/1 'Poppins'; color: #cfd0da;
+}
+.browser .inner { padding: 36px 38px; }
+
+/* makieta telefonu */
+.phone {
+  width: 420px; border: 6px solid #e9e9ef; border-radius: 62px; background: #0b0b11; overflow: hidden; position: relative;
+  box-shadow: 0 0 140px rgba(120,80,255,.16);
+}
+.phone .notch { width: 130px; height: 32px; border-radius: 16px; background: #e9e9ef; margin: 18px auto 0; }
+
+/* elementy „szkieletu" strony w makietach */
+.sk { height: 18px; border-radius: 9px; background: #3a3a44; }
+.sk.light { background: #e9e9ef; }
+.hero { border-radius: 24px; background: linear-gradient(110deg, #3b5bd6 0%, #6a40c9 55%, #7d3fb8 100%); }
+.tile { border-radius: 18px; background: #1d1d24; border: 1.5px solid #2c2c34; }
+.dashed { border: 2.5px dashed #6b55c9; border-radius: 18px; }
+
+/* ikona w obrysowanym kwadracie (oś czasu / lista z ikonami) */
+.icon-box { flex: none; width: 102px; height: 102px; border-radius: 26px; border: 2px solid #5a3fae; background: #120f22; display: grid; place-items: center; }
+.icon-box.on { background: linear-gradient(135deg, #4e8bff, #b767ff); border: none; box-shadow: 0 0 50px rgba(138,96,255,.5); }
+.icon-box svg { width: 52px; height: 52px; stroke: #fff; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+/* pasek postępu jak w serii „Twoja strona ładuje się…” */
+.progress { height: 10px; border-radius: 5px; background: #1d1d24; overflow: hidden; }
+.progress > i { display: block; height: 100%; border-radius: 5px; background: var(--grad); }
