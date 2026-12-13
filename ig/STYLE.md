@@ -70,5 +70,7 @@ ig/
 - Proces współpracy w 5 krokach (seria „Twoja strona ładuje się…”)
 - Wizytówka Google + strona: „Strona zdobywa zaufanie”, „Razem działają najlepiej”, „Masz wszystkie trzy elementy?”
 - 2026-12-14: Sprawdź stronę w telefonie (test w 4 punktach)
+- 2026-12-16: Mit „Wystarczy mi Facebook” (profil vs strona, post → link w bio → strona → telefon)
+- 2026-12-18: Jedna strona czy kilka? One-page vs podstrony po ludzku (kiedy co wybrać)
 
 Po każdej publikacji dopisz temat do tej listy.

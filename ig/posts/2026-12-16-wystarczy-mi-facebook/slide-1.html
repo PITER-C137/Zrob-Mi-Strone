@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../template/base.css">
+<style>
+  .feed { position: absolute; left: 50%; transform: translateX(-50%); top: 596px; width: 640px; display: flex; flex-direction: column; gap: 22px; }
+  .post { padding: 24px 28px 28px; border-radius: 26px; background: #121219; border: 1.5px solid #2c2c34; }
+  .post .head { display: flex; align-items: center; gap: 16px; }
+  .post .av { width: 52px; height: 52px; border-radius: 50%; background: var(--grad); flex: none; }
+  .post .when { margin-left: auto; font: 500 22px/1 'Poppins'; color: var(--muted); }
+  .post .img { margin-top: 22px; height: 130px; border-radius: 18px; background: #1d1d24; }
+  .post .img.hero { background: linear-gradient(110deg, #3b5bd6 0%, #6a40c9 55%, #7d3fb8 100%); }
+  .post .lines { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+  .p2 { opacity: .55; }
+  .p3 { border: 2.5px dashed #6b55c9; background: #0e0d18; }
+  .p3 .av { opacity: .5; }
+  .p3 .ttl { font: 700 30px/1 'Poppins'; color: #fff; }
+  .lost {
+    position: absolute; right: -50px; bottom: -40px; height: 62px; padding: 0 26px 0 18px; border-radius: 31px;
+    display: inline-flex; align-items: center; gap: 14px;
+    background: var(--tag-fill); border: 1.5px solid var(--tag-border); font: 600 26px/1 'Poppins'; color: var(--tag-text);
+    box-shadow: 0 0 60px rgba(138,96,255,.35);
+  }
+  .lost svg { width: 28px; height: 28px; stroke: var(--tag-text); fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head><body>
+<div class="slide">
+  <div class="top"><img class="logo" src="../../template/logo.svg"><span class="handle">@zrob_mi_strone</span><span class="tag">Mit</span></div>
+  <div class="content">
+    <div class="h1">„Wystarczy mi<br><span class="grad">Facebook.”</span></div>
+    <div class="lead">Profil w social mediach to świetny dodatek. Ale strony nie zastąpi. Zobacz, dlaczego.</div>
+  </div>
+  <div class="feed">
+    <div class="post">
+      <div class="head"><span class="av"></span><span class="sk" style="width:190px;background:#4a4a55"></span><span class="when">2 godz.</span></div>
+      <div class="img hero"></div>
+      <div class="lines"><span class="sk" style="width:82%"></span><span class="sk" style="width:56%;background:#2c2c35"></span></div>
+    </div>
+    <div class="post p2">
+      <div class="head"><span class="av"></span><span class="sk" style="width:190px;background:#4a4a55"></span><span class="when">5 dni</span></div>
+      <div class="lines"><span class="sk" style="width:74%"></span><span class="sk" style="width:48%;background:#2c2c35"></span></div>
+    </div>
+    <div class="post p3">
+      <div class="head"><span class="av"></span><span class="ttl">Cennik usług</span><span class="when">5 tyg.</span></div>
+    </div>
+    <div class="lost"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>Gdzie ten cennik?</div>
+  </div>
+</div>
+</body></html>

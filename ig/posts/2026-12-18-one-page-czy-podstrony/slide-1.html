@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../template/base.css">
+<style>
+  .chip {
+    position: absolute; height: 54px; padding: 0 26px; border-radius: 27px; display: inline-flex; align-items: center;
+    background: var(--tag-fill); border: 1.5px solid var(--tag-border);
+    font: 600 23px/1 'Poppins'; letter-spacing: 2.3px; text-transform: uppercase; color: var(--tag-text);
+  }
+  .page { position: absolute; border: 6px solid #e9e9ef; border-radius: 30px; background: #0b0b11; overflow: hidden; box-shadow: 0 0 120px rgba(120,80,255,.14); }
+  .page .bar { height: 62px; display: flex; align-items: center; gap: 10px; padding: 0 20px; border-bottom: 5px solid #e9e9ef; }
+  .page .dot { width: 13px; height: 13px; border-radius: 50%; background: #fff; flex: none; }
+  .page .url { margin-left: 14px; flex: 1; height: 32px; border-radius: 16px; background: #1c1c23; display: flex; align-items: center; padding: 0 16px; font: 400 19px/1 'Poppins'; color: #cfd0da; white-space: nowrap; }
+  .page .in { padding: 22px; display: flex; flex-direction: column; gap: 16px; }
+  .nav { display: flex; align-items: center; gap: 10px; }
+  .nav .lg { width: 30px; height: 30px; border-radius: 8px; background: var(--grad); flex: none; }
+  .nav .burger { margin-left: auto; width: 28px; display: flex; flex-direction: column; gap: 5px; }
+  .nav .burger i { height: 4px; border-radius: 2px; background: #e9e9ef; }
+  .page .hero { height: 104px; }
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .g2 .tile { height: 66px; }
+  .btnm { align-self: flex-start; height: 44px; width: 150px; border-radius: 22px; background: #fff; }
+  .track { position: absolute; right: 10px; top: 90px; bottom: 18px; width: 8px; border-radius: 4px; background: #1d1d24; }
+  .track i { display: block; height: 34%; margin-top: 40%; border-radius: 4px; background: var(--grad); }
+  .ttl { font: 700 32px/1 'Poppins'; color: #fff; }
+  .row { display: flex; align-items: center; gap: 14px; }
+  .row .sq { width: 46px; height: 46px; border-radius: 12px; border: 2px solid #5a3fae; background: #120f22; flex: none; }
+  .row .ln { flex: 1; display: flex; flex-direction: column; gap: 9px; }
+</style>
+</head><body>
+<div class="slide">
+  <div class="top"><img class="logo" src="../../template/logo.svg"><span class="handle">@zrob_mi_strone</span><span class="tag">Po ludzku</span></div>
+  <div class="content">
+    <div class="h1">Jedna strona<br><span class="grad">czy kilka?</span></div>
+    <div class="lead">One-page czy podstrony? Wyjaśniam po ludzku, czym się różnią i&nbsp;co wybrać.</div>
+  </div>
+
+  <!-- lewa: one-page -->
+  <span class="chip" style="left:90px;top:640px">One-page</span>
+  <div class="page" style="left:90px;top:722px;width:370px;height:540px">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">twoja-firma.pl</span></div>
+    <div class="in" style="padding-right:34px">
+      <div class="nav"><span class="lg"></span><span class="sk" style="width:110px;background:#4a4a55"></span><span class="burger"><i></i><i></i><i></i></span></div>
+      <div class="hero"></div>
+      <div class="g2"><div class="tile"></div><div class="tile"></div></div>
+      <span class="sk" style="width:80%"></span>
+      <span class="sk" style="width:55%;background:#2c2c35"></span>
+      <div class="g2"><div class="tile"></div><div class="tile"></div></div>
+      <span class="btnm"></span>
+    </div>
+    <div class="track"><i></i></div>
+  </div>
+
+  <!-- prawa: podstrony -->
+  <span class="chip" style="left:560px;top:640px">Podstrony</span>
+  <div class="page" style="left:640px;top:722px;width:350px;height:400px;opacity:.55">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/kontakt</span></div>
+  </div>
+  <div class="page" style="left:600px;top:794px;width:350px;height:400px;opacity:.8">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/cennik</span></div>
+  </div>
+  <div class="page" style="left:560px;top:866px;width:350px;height:396px">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">/oferta</span></div>
+    <div class="in" style="gap:20px">
+      <div class="ttl">Oferta</div>
+      <div class="row"><span class="sq"></span><span class="ln"><span class="sk" style="width:85%"></span><span class="sk" style="width:55%;background:#2c2c35"></span></span></div>
+      <div class="row"><span class="sq"></span><span class="ln"><span class="sk" style="width:70%"></span><span class="sk" style="width:50%;background:#2c2c35"></span></span></div>
+      <div class="row"><span class="sq"></span><span class="ln"><span class="sk" style="width:78%"></span><span class="sk" style="width:45%;background:#2c2c35"></span></span></div>
+    </div>
+  </div>
+</div>
+</body></html>
