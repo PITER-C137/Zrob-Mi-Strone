@@ -72,5 +72,8 @@ ig/
 - 2026-12-14: Sprawdź stronę w telefonie (test w 4 punktach)
 - 2026-12-16: Mit „Wystarczy mi Facebook” (profil vs strona, post → link w bio → strona → telefon)
 - 2026-12-18: Jedna strona czy kilka? One-page vs podstrony po ludzku (kiedy co wybrać)
+- 2026-12-21: Godziny w święta (TIP): gdzie je zaktualizować (strona, wizytówka Google, social media) i jak napisać komunikat
+- 2026-12-23: 3 mity o nowej stronie: „to potrwa miesiącami”, „muszę znać się na technice”, „po publikacji zostanę sam”
+- 2026-12-27: Checklista przed startem strony (5 rzeczy do przygotowania + czym się zajmę: teksty, domena, hosting, wycena)
 
 Po każdej publikacji dopisz temat do tej listy.

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../template/base.css">
+<style>
+  .browser { position: absolute; left: 90px; top: 620px; width: 900px; }
+  .notice { display: flex; align-items: center; gap: 16px; height: 74px; padding: 0 30px; background: var(--grad); font: 600 27px/1 'Poppins'; color: #fff; }
+  .notice svg { width: 32px; height: 32px; stroke: #fff; fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .browser .inner { padding: 30px 38px 36px; display: flex; flex-direction: column; gap: 26px; }
+  .nav { display: flex; align-items: center; gap: 14px; }
+  .nav .lg { width: 38px; height: 38px; border-radius: 10px; background: var(--grad); flex: none; }
+  .nav .links { margin-left: auto; display: flex; gap: 14px; }
+  .nav .links .sk { width: 80px; height: 16px; background: #2c2c35; }
+  .hours { border-radius: 22px; background: #13131a; border: 1.5px solid #2a2a32; padding: 26px 26px 22px; }
+  .hours .ttl { font: 700 30px/1 'Poppins'; color: #fff; margin: 0 0 16px 20px; }
+  .hr { display: flex; justify-content: space-between; align-items: center; height: 60px; padding: 0 20px; border-radius: 14px; font: 500 26px/1 'Poppins'; color: #cfd0da; }
+  .hr + .hr { margin-top: 8px; }
+  .hr.new { border: 2.5px dashed #6b55c9; color: #fff; font-weight: 600; }
+  .hr.new .v { font-weight: 700; }
+</style>
+</head><body>
+<div class="slide">
+  <div class="top"><img class="logo" src="../../template/logo.svg"><span class="handle">@zrob_mi_strone</span><span class="tag">Tip</span></div>
+  <div class="content">
+    <div class="h1">Zmieniasz godziny<br><span class="grad">na święta?</span></div>
+    <div class="lead">Klient sprawdzi je w&nbsp;telefonie, zanim do Ciebie przyjdzie. <b>Daj mu znać w&nbsp;sieci.</b></div>
+  </div>
+
+  <div class="browser">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">twoja-firma.pl</span></div>
+    <div class="notice"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Święta: 24–26.12 nieczynne</div>
+    <div class="inner">
+      <div class="nav"><span class="lg"></span><span class="sk" style="width:130px;background:#4a4a55"></span><span class="links"><span class="sk"></span><span class="sk"></span><span class="sk"></span></span></div>
+      <div class="hours">
+        <div class="ttl">Godziny otwarcia</div>
+        <div class="hr"><span>Pon–Pt</span><span>9:00–17:00</span></div>
+        <div class="hr"><span>Sobota</span><span>9:00–13:00</span></div>
+        <div class="hr new"><span>24–26.12</span><span class="v grad">nieczynne</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>
