@@ -19,7 +19,8 @@ Każde cotygodniowe uruchomienie Claude czyta ten plik od początku do końca, z
 
 ## Rytm
 
-- 3 posty tygodniowo: **poniedziałek, środa i piątek o 10:00** (Europe/Warsaw). To najlepsze godziny według Metricool.
+- 3 posty tygodniowo: **poniedziałek, środa i piątek** (Europe/Warsaw).
+- **Godzina według statystyk, nie z góry:** co tydzień `getBestTimeToPostByNetwork` (instagram, Europe/Warsaw) na nadchodzący tydzień i dla każdego dnia publikacji wybieramy godzinę z najwyższą wartością (decyzja właściciela z 20.12.2026).
 - Plan Metricool Free ma limit 20 postów miesięcznie, więc nie przekraczamy 3 tygodniowo.
 - Formaty: karuzele 3–7 slajdów (preferowane) i pojedyncze grafiki. Zrzuty realizacji tylko z linków podanych przez właściciela.
 
