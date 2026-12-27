@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../template/base.css">
+<style>
+  .browser { position: absolute; left: 90px; top: 630px; width: 900px; }
+  .browser .bar { height: 78px; border-bottom: none; }
+  .load { height: 6px; background: #e9e9ef; }
+  .load i { display: block; width: 52%; height: 100%; background: var(--grad); }
+  .browser .inner { padding: 30px 36px 40px; display: flex; flex-direction: column; gap: 24px; }
+  .nav { display: flex; align-items: center; gap: 14px; }
+  .nav .lg { width: 44px; height: 44px; border-radius: 12px; background: var(--grad); flex: none; }
+  .nav .m { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+  .nav .m .sk { background: #2c2c35; width: 90px; }
+  .nav .m .pl { width: 56px; height: 34px; border-radius: 17px; background: #4a4a55; }
+  .browser .hero { height: 220px; padding: 40px 40px; display: flex; flex-direction: column; gap: 20px; }
+  .hero .sk { background: rgba(255,255,255,.9); height: 28px; border-radius: 14px; }
+  .hero .pb { margin-top: 10px; width: 190px; height: 52px; border-radius: 26px; background: #0b0b11; }
+  .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .g3 .tile { height: 112px; padding: 24px; }
+  .g3 .tile .sk { width: 70%; height: 14px; background: #4a4a55; }
+  .g3 .tile .sk + .sk { margin-top: 14px; width: 48%; background: #2c2c35; }
+
+  .timer {
+    position: absolute; right: 90px; top: 1000px; width: 236px; height: 236px; border-radius: 50%;
+    background: conic-gradient(#4e8bff 0deg, #b767ff 288deg, #2a2a32 288deg 360deg);
+    box-shadow: 0 0 90px rgba(138,96,255,.5);
+    display: grid; place-items: center;
+  }
+  .timer::before { content: ""; position: absolute; inset: 16px; border-radius: 50%; background: #0b0b11; }
+  .timer .v { position: relative; font: 700 78px/1 'Poppins'; letter-spacing: -2px; }
+  .timer .v small { font-size: 46px; letter-spacing: 0; }
+</style>
+</head><body>
+<div class="slide">
+  <div class="top"><img class="logo" src="../../template/logo.svg"><span class="handle">@zrob_mi_strone</span><span class="tag">Sprawdź się</span></div>
+  <div class="content">
+    <div class="h1">Zrób test<br><span class="grad">5 sekund.</span></div>
+    <div class="lead">Otwórz swoją stronę, policz do pięciu i&nbsp;zamknij.<br><b>Co zostało Ci w&nbsp;głowie?</b></div>
+  </div>
+
+  <div class="browser">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">twoja-firma.pl</span></div>
+    <div class="load"><i></i></div>
+    <div class="inner">
+      <div class="nav"><span class="lg"></span><span class="sk" style="width:150px;background:#4a4a55"></span><span class="m"><span class="sk"></span><span class="sk"></span><span class="pl"></span></span></div>
+      <div class="hero">
+        <span class="sk" style="width:62%"></span>
+        <span class="sk" style="width:44%"></span>
+        <span class="pb"></span>
+      </div>
+      <div class="g3">
+        <div class="tile"><div class="sk"></div><div class="sk"></div></div>
+        <div class="tile"><div class="sk"></div><div class="sk"></div></div>
+        <div class="tile"><div class="sk"></div><div class="sk"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="timer"><span class="v grad">5<small> s</small></span></div>
+</div>
+</body></html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../template/base.css">
+<style>
+  .chat { position: absolute; left: 90px; top: 630px; width: 900px; border: 6px solid #e9e9ef; border-radius: 34px; background: #0b0b11; overflow: hidden; box-shadow: 0 0 140px rgba(120,80,255,.14); }
+  .chat .hd { height: 96px; display: flex; align-items: center; gap: 18px; padding: 0 30px; border-bottom: 5px solid #e9e9ef; }
+  .chat .hd img { width: 52px; height: 52px; }
+  .chat .hd .nm { font: 600 26px/1 'Poppins'; color: #fff; }
+  .chat .hd .st { margin-left: auto; display: flex; gap: 8px; }
+  .chat .hd .st i { width: 10px; height: 10px; border-radius: 50%; background: #e9e9ef; }
+  .msgs { padding: 32px 30px 34px; display: flex; flex-direction: column; gap: 18px; }
+  .m { display: flex; align-items: center; justify-content: flex-end; gap: 16px; }
+  .n { flex: none; width: 44px; height: 44px; border-radius: 50%; background: #fff; display: grid; place-items: center; font: 700 22px/1 'Poppins'; color: #0b0b11; }
+  .b { padding: 22px 28px; border-radius: 30px 30px 8px 30px; background: var(--grad-btn); display: flex; flex-direction: column; gap: 12px; }
+  .b .sk { height: 16px; border-radius: 8px; background: rgba(255,255,255,.88); }
+  .b .sk + .sk { background: rgba(255,255,255,.55); }
+  .r { align-self: flex-start; margin-top: 8px; padding: 24px 30px; border-radius: 30px 30px 30px 8px; background: #1d1d24; border: 1.5px solid #2c2c34; display: flex; gap: 12px; }
+  .r i { width: 16px; height: 16px; border-radius: 50%; background: #8b8da3; }
+  .r i:nth-child(2) { background: #b9a6ff; }
+  .r i:nth-child(3) { background: #e9e9ef; }
+</style>
+</head><body>
+<div class="slide">
+  <div class="top"><img class="logo" src="../../template/logo.svg"><span class="handle">@zrob_mi_strone</span><span class="tag">Pierwszy krok</span></div>
+  <div class="content">
+    <div class="h1">Co napisać<br><span class="grad">w pierwszym DM?</span></div>
+    <div class="lead">Nie musisz mieć gotowego planu.<br><b>Wystarczą 3 zdania.</b></div>
+  </div>
+
+  <div class="chat">
+    <div class="hd"><img src="../../template/logo.svg"><span class="nm">zrob_mi_strone</span><span class="st"><i></i><i></i><i></i></span></div>
+    <div class="msgs">
+      <div class="m"><span class="n">1</span><div class="b"><span class="sk" style="width:400px"></span><span class="sk" style="width:260px"></span></div></div>
+      <div class="m"><span class="n">2</span><div class="b"><span class="sk" style="width:340px"></span><span class="sk" style="width:220px"></span></div></div>
+      <div class="m"><span class="n">3</span><div class="b"><span class="sk" style="width:440px"></span><span class="sk" style="width:300px"></span></div></div>
+      <div class="r"><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</div>
+</body></html>

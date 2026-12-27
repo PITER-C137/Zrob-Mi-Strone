@@ -76,5 +76,8 @@ ig/
 - 2026-12-21: Godziny w święta (TIP): gdzie je zaktualizować (strona, wizytówka Google, social media) i jak napisać komunikat
 - 2026-12-23: 3 mity o nowej stronie: „to potrwa miesiącami”, „muszę znać się na technice”, „po publikacji zostanę sam”
 - 2026-12-27: Checklista przed startem strony (5 rzeczy do przygotowania + czym się zajmę: teksty, domena, hosting, wycena)
+- 2026-12-28: Test 5 sekund (SPRAWDŹ SIĘ): pierwszy ekran strony ma odpowiedzieć na 3 pytania: co robisz, gdzie działasz, jak się skontaktować (przykład przed/po)
+- 2026-12-30: Zdjęcia na stronę telefonem (TIP): 5 zasad dobrego zdjęcia + co sfotografować (wejście i szyld, wnętrze, Ty i zespół, realizacje)
+- 2027-01-01: Co napisać w pierwszym DM (proces): 3 zdania (czym się zajmujesz i gdzie, co już masz, czego potrzebujesz) + co dalej po wiadomości
 
 Po każdej publikacji dopisz temat do tej listy.
